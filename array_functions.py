@@ -7,5 +7,5 @@ print(str(array_num))
 print(array_num.count(6))
 
 print(array_num)
-print(array_num.reverse())
+array_num.reverse()
 print(list(array_num))
